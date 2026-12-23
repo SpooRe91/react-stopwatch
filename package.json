@@ -63,5 +63,13 @@
     "@testing-library/user-event": "^14.5.2",
     "sass": "^1.79.3",
     "webpack-dev-middleware": "^7.4.2"
+  },
+  "overrides": {
+    "sockjs": {
+      "websocket-driver": "0.8.3"
+    },
+    "faye-websocket": {
+      "websocket-driver": "0.8.3"
+    }
   }
 }
